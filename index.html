@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Cooks - Authentic Indian Cusine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/3014/3014447.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- HEADER SECTION -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Royal Cooks </h1>
+                    <span class="tagline">Authentic Indian Cusine </span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome To Royal Cooks</h2>
+                <p>Experiance the taste of traditional Indian Cusine which best Suits the culture and the aesthetcis</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Make A reservation</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Discover our carefulluy crafted dishes.</p>
+                <div class="menu-categories">
+                    <div class="menu-category">
+                        <h3>Appetizers</h3>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Biryani</h4>
+                                <p>Traditional Hyderabadi Biryani</p>
+                            </div>
+                            <span class="price">1200₹</span>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Butter Chicken</h4>
+                                <p>Taste butter chicken like never before </p>
+                            </div>
+                            <span class="price">1000₹</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--ABOUT SECTION-->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">Royal Cooks</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae ducimus molestiae dicta
+                            maxime a delectus repudiandae eum omnis amet. Laudantium repellat beatae cum, labore amet
+                            magnam ipsam ab expedita, nemo corporis veritatis fugit.
+                        </p>
+                        <p>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore omnis hic quod pariatur
+                            quis accusantium dolores saepe ex, doloremque voluptatem quam voluptate illum sequi. Minus
+                            quae quis atque modi id.
+                        </p>
+                    </div>
+
+                    <div class="about-image">
+                        <img src="https://images.indianexpress.com/2023/09/dakshin.jpg" alt="image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION-->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+
+                        <div class="contact-item">
+                            <strong>Address:</strong>
+                            <p>XYZ ROAD ,NEW DELHI ,INDIA</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <p>(+91) 53353 00001</p>
+                            <p>(+91) 45653 35321</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>royalcooks@gmail.com</p>
+                            <p>royalcooks2@email.com</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-form">
+                        <h3>Make a Reservation</h3>
+                        <form action="">
+                            <div class="form-group">
+                                <label for="name">Full Name:</label>
+                                <input type="text" name="name" id="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email id:</label>
+                                <input type="email" name="email" id="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone:</label>
+                                <input type="tel" name="phone" id="phone" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="date">Reservation Date:</label>
+                                <input type="date" name="date" id="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Time:</label>
+                                <select name="time" id="time">
+                                    <option value="">Select Time</option>
+                                    <option value="12:00">12:00</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests">Number Of Guests:</label>
+                                <input type="number" name="guests" id="guests" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Special Requests:</label>
+                                <textarea name="message" id="message" rows="4"
+                                    placeholder="Any special requirements"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" id="reserve-btn">Submit Reservation</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Royal Cooks</h3>
+                    <p>Authentic traditional Indian Food</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Monday - Friday : 10:00 AM - 9:00 PM</p>
+                    <p>Saturday - Sunday : 10:00 AM - 12:00 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Youtube</a>
+
+                    </div>
+                </div>
+
+            </div>
+            
+                <div class="footer-bottom">
+                    <p>&copy; Royal Cooks Restaurent . All rights reserved</p>
+                    <p>Made By ~ Rahul Roy</p>
+                </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
